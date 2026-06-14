@@ -1,0 +1,101 @@
+body {
+
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f4f4f4;
+
+    color: #333;
+
+}
+
+header {
+
+    background-color: #0066cc;
+
+    color: white;
+
+    padding: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 15px;
+
+}
+
+nav a:hover {
+
+    color: yellow;
+
+}
+
+.hero {
+
+    text-align: center;
+
+    padding: 40px;
+
+}
+
+.services {
+
+    display: flex;
+
+    gap: 20px;
+
+    padding: 20px;
+
+}
+
+.service {
+
+    flex: 1;
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+}
+
+.service:hover {
+
+    transform: scale(1.05);
+
+}
+
+footer {
+
+    background-color: #0066cc;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 15px;
+
+}
+
+@media (max-width: 768px) {
+
+    .services {
+
+        flex-direction: column;
+
+    }
+
+}
